@@ -1,0 +1,15 @@
+[
+  {
+    "version": "2.3.0",
+    "url": "https://github.com/playgameservices/play-games-plugin-for-unity/releases/download/v2.3.0/GooglePlayGamesPlugin-2.3.0.unitypackage",
+    "sha256": "1b0ecc5e2fd5437e1c26863f63367f5c983452afc4eeae8a1e5dcaa07b9e7518",
+    "sha": "2d6ccb6fb233d49470065753729106905f46fc93",
+    "notices": [
+      {
+        "name": "LICENSE",
+        "url": "https://raw.githubusercontent.com/playgameservices/play-games-plugin-for-unity/2d6ccb6fb233d49470065753729106905f46fc93/LICENSE",
+        "sha256": "073fef4de0de76f17363c806f967dfdaf35e6391013ec491b0309787c82bc4d1"
+      }
+    ]
+  }
+]

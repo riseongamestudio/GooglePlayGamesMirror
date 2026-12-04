@@ -1,0 +1,23 @@
+{
+  "revision": 1,
+  "repository": "riseongamestudio/upm",
+  "sha": "b403a171a08137b804938f6272df4b8001dfdf5f",
+  "files": {
+    "tools/riseon/__init__.py": "8b530aa42d3be0401e089fcec5d07b20700cf0629c3b9d0bf2371c53d8bc734b",
+    "tools/riseon/bytes_format.py": "9ac3166b0d123bba810f9614df6a35e9309c2402f53bae9ceb18456cc38e0e38",
+    "tools/riseon/cli.py": "afad561ea213aa0c810d461d98cf20d0d9f1f18d9d1f723e997cdced1255af7b",
+    "tools/riseon/config.py": "4cfbd96a5d3577fbbc03904ae2e97822bd18b017c2d70ae775100c46f664ba59",
+    "tools/riseon/doctor.py": "1ae008b085caab852da91581e561808e16a76b20ea950d820c851ebb41f0d450",
+    "tools/riseon/dotnet_sdk.py": "609af446bf90429447a0cdb6f88a7355a58b020a7e08d8f32e08dc64996ed0eb",
+    "tools/riseon/init_pack.py": "db42a61d213602d210cc5c15a9f9519bb387bca09ebe1d6c9f005d79f0081f37",
+    "tools/riseon/markdown.py": "9706b77575899a000ba0c910cad5e4f694eae5df3dbaccad384e6af462026ef2",
+    "tools/riseon/release.py": "9e8e8fa590acb50ff7f9f55a1bf00274bb7be278f45c1a254e404d07afb862d4",
+    "tools/riseon/requirements.txt": "f4a6652280946fc8b8739ae6269f741861169a7ff4d08872ec0d503bfc37d534",
+    "tools/riseon/sandbox.py": "276fb4ee5ad2177e3816dd1c4a8ac3e67e90e4c1cdc9d2882204943754bf86fd",
+    "tools/riseon/semver.py": "be135f878a693e04cd0bb60c264971b45a199f2f8cbf551a34462acf5718eeda",
+    "tools/riseon/tooling_pin.py": "6f3e648e86844eba7d1056da294e55b027193a9bad9130952229396102f7d0fd",
+    "tools/riseon/upgrade_game.py": "d262dd9e78004c0dd4e6e6fd554d25b392e05a4bf84177aeaa6cd015d83cb5f7",
+    "tools/riseon/validate.py": "07e07f8ed677244c5fb633df71dd9e9cdd3308a57c7fd886c89889200ec725c3",
+    "tools/riseon/yaml_migration.py": "1b30a17e4a630f2a9c635c8ccde4f005920fb106b025ef923a5f1dea56a3b4dc"
+  }
+}
